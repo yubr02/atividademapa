@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Matheus Santos Carvalho</title>
+    <meta name="description" content="Projetos fullstack de Matheus Santos Carvalho com React, Java, Go, MySQL, PHP, Python e inteligência artificial aplicada.">
+    <meta name="keywords" content="projetos fullstack, portfólio, React, Java, Golang, MySQL, IA, Matheus Santos Carvalho">
+    <meta name="author" content="Matheus Santos Carvalho">
+    <link rel="icon" type="image/png" href="src/icons/logofavicon.png">
+    <script>
+        (function () {
+            try {
+                document.documentElement.setAttribute("data-theme", localStorage.getItem("portfolio-theme") || "dark");
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            }
+        }());
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-kicker">Portfólio</span>
+            <h1>Matheus Santos Carvalho</h1>
+        </div>
+        <div class="header-actions">
+            <button type="button" class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="projetos.html" class="active">Projetos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Alternar modo claro e escuro" aria-pressed="false">
+                <span class="theme-toggle-icon" aria-hidden="true">&#9728;</span>
+                <span class="theme-toggle-text">Modo claro</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="section-kicker">Portfólio organizado</p>
+                <h2>Projetos Fullstack</h2>
+            </div>
+
+            <div class="project-group">
+                <div class="group-header">
+                    <h3>Projetos principais</h3>
+                    <p>Projetos que conectam interface, regra de negócio, autenticação, persistência de dados e soluções reais.</p>
+                </div>
+
+                <div class="projetos-lista">
+                    <article class="projeto-card featured-project client-project">
+                        <video src="src/projetos/AC Engenharia e Energia Solar - Opera 2026-03-23 04-10-53 (1).mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <span class="project-badge">Projeto real entregue</span>
+                            <h4>AC Engenharia e Energia Solar</h4>
+                            <p class="project-context">Site desenvolvido para apresentar serviços da empresa, reforçar a presença digital da marca e facilitar o contato com clientes.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/react.png" alt="Ícone do React" title="React" class="skill-icon">
+                                <img src="src/icons/javascript.png" alt="Ícone do JavaScript" title="JavaScript" class="skill-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <video src="src/projetos/SGV Dashboard.mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <h4>Dashboard Financeiro</h4>
+                            <p class="project-context">Dashboard para organizar dados financeiros, facilitar consultas e apoiar decisões com uma interface mais visual.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/react.png" alt="Ícone do React" title="React" class="skill-icon">
+                                <img src="src/icons/java.png" alt="Ícone do Java" title="Java" class="skill-icon">
+                                <img src="src/icons/mysql.png" alt="Ícone do MySQL" title="MySQL" class="skill-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card featured-project ai-project">
+                        <video src="src/projetos/Login _ Help Desk com IA - Opera 2026-03-21 19-01-49.mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <h4>Help Desk com IA</h4>
+                            <p class="project-context">Sistema pensado para apoiar atendimentos, organizar solicitações e aplicar recursos de IA para tornar o suporte mais ágil.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/javascript.png" alt="Ícone do JavaScript" title="JavaScript" class="skill-icon">
+                                <img src="src/icons/mysql.png" alt="Ícone do MySQL" title="MySQL" class="skill-icon">
+                                <img src="src/icons/python.png" alt="Ícone do Python" title="Python" class="skill-icon">
+                                <img src="src/icons/icons8-inteligência-artificial.gif" alt="Ícone de inteligência artificial" title="Inteligência Artificial" class="skill-icon">
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yubr02/help-desk/tree/main" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card featured-project">
+                        <video src="src/projetos/Login Seguro JWT.mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <h4>Login Seguro JWT</h4>
+                            <p class="project-context">Sistema de autenticação com API REST em Golang, token JWT, front-end em React e persistência de dados em MySQL.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/go.png" alt="Ícone da linguagem Go" title="Golang" class="skill-icon">
+                                <img src="src/icons/react.png" alt="Ícone do React" title="React" class="skill-icon">
+                                <img src="src/icons/mysql.png" alt="Ícone do MySQL" title="MySQL" class="skill-icon">
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yubr02/SLAUTJWT" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <video src="src/projetos/todolist.mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <h4>Lista de Tarefas</h4>
+                            <p class="project-context">Aplicação criada para organizar tarefas do dia a dia com operações CRUD, interface simples e persistência em banco de dados.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/go.png" alt="Ícone da linguagem Go" title="Golang" class="skill-icon">
+                                <img src="src/icons/mysql.png" alt="Ícone do MySQL" title="MySQL" class="skill-icon">
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yubr02/go-todo-api" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card featured-project">
+                        <video src="src/projetos/farmaexpress.mp4" class="projeto-img" autoplay loop muted playsinline></video>
+                        <div class="projeto-info">
+                            <h4>FarmaExpress</h4>
+                            <p class="project-context">Sistema para facilitar consulta e organização de pedidos de medicamentos, conectando necessidade social a uma solução digital prática.</p>
+                            <div class="projeto-linguagens">
+                                <img src="src/icons/html5.png" alt="Ícone de HTML5" title="HTML e CSS" class="skill-icon">
+                                <img src="src/icons/javascript.png" alt="Ícone do JavaScript" title="JavaScript" class="skill-icon">
+                                <img src="src/icons/php.png" alt="Ícone do PHP" title="PHP" class="skill-icon">
+                                <img src="src/icons/mysql.png" alt="Ícone do MySQL" title="MySQL" class="skill-icon">
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yubr02/farmaexpress" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button type="button" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+    <footer><p>&copy; 2026 Matheus Santos Carvalho. Todos os direitos reservados.</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

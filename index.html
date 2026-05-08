@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matheus | Portfólio Full Stack</title>
+    <title>Matheus Santos Carvalho | Portfólio Full Stack</title>
+    <meta name="description" content="Portfólio de Matheus Santos Carvalho, desenvolvedor Full Stack JR com projetos em React, Java, Go, PHP, MySQL e IA aplicada.">
+    <meta name="keywords" content="Matheus Santos Carvalho, portfólio, desenvolvedor full stack, front-end, React, JavaScript, Java, Golang">
+    <meta name="author" content="Matheus Santos Carvalho">
     <link rel="icon" type="image/png" href="src/icons/logofavicon.png">
     <script>
+        /* Carrega o tema antes da folha de estilos para evitar troca visual ao abrir a página. */
         (function () {
             try {
                 var savedTheme = localStorage.getItem("portfolio-theme");
-                var theme = savedTheme || "dark";
-                document.documentElement.setAttribute("data-theme", theme);
+                document.documentElement.setAttribute("data-theme", savedTheme || "dark");
             } catch (error) {
                 document.documentElement.setAttribute("data-theme", "dark");
             }
@@ -24,20 +27,21 @@
             <span class="brand-kicker">Portfólio</span>
             <h1>Matheus Santos Carvalho</h1>
         </div>
+
         <div class="header-actions">
-            <button type="button" class="menu-toggle" aria-label="Abrir menu de navegacao" aria-expanded="false" aria-controls="site-nav">
+            <button type="button" class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="site-nav">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
-            <nav class="site-nav" id="site-nav">
-                <a href="#sobre">Sobre</a>
-                <a href="#skills">Skills</a>
-                <a href="#cursos">Cursos</a>
-                <a href="#mindset">Mindset</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contato">Contato</a>
+
+            <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+                <a href="index.html" class="active">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="contato.html">Contato</a>
             </nav>
+
             <button type="button" class="theme-toggle" aria-label="Alternar modo claro e escuro" aria-pressed="false">
                 <span class="theme-toggle-icon" aria-hidden="true">&#9728;</span>
                 <span class="theme-toggle-text">Modo claro</span>
@@ -46,574 +50,73 @@
     </header>
 
     <main>
-        <section id="sobre" class="hero-section">
+        <section class="hero-section">
             <div class="hero-copy">
                 <p class="eyebrow">Desenvolvedor Full Stack JR</p>
                 <h2>Não escrevo só código. Resolvo problemas.</h2>
                 <p class="hero-text">
-                    Sou o Matheus, estudante de Engenharia de Software e desenvolvedor apaixonado por tecnologia e por criar soluções que funcionam de verdade.
+                    Sou o Matheus, estudante de Engenharia de Software e desenvolvedor apaixonado por tecnologia, sistemas web e soluções que funcionam de verdade.
                 </p>
+
                 <div class="hero-actions">
-                    <a href="https://wa.me/5511989977143" target="_blank" rel="noreferrer" class="cta-button cta-primary">Disponível para oportunidades como Desenvolvedor Full Stack</a>
-                    <a href="#projetos" class="cta-button cta-secondary">Ver projetos</a>
+                    <a href="projetos.html" class="cta-button cta-primary">Ver projetos</a>
+                    <a href="sobre.html" class="cta-button cta-secondary">Conhecer minha trajetória</a>
                     <a href="src/certificados/curriculo/Matheus_Fullstack_Developer.pdf" download="Matheus_Fullstack_Developer.pdf" class="cta-button cta-secondary">Baixar currículo</a>
-                    <a href="https://www.linkedin.com/in/matheus-santos-carvalho-88a610338" target="_blank" rel="noreferrer" class="cta-button cta-ghost">Me contratar</a>
                 </div>
-                <div class="hero-highlights">
+
+                <div class="hero-highlights" aria-label="Principais áreas de atuação">
                     <span>Fullstack</span>
                     <span>APIs</span>
                     <span>Sistemas web</span>
                     <span>IA aplicada</span>
                 </div>
             </div>
-            <div class="hero-panel">
-                <img src="foto/minha foto.png" alt="Foto de Matheus" class="foto-perfil">
+
+            <aside class="hero-panel" aria-label="Resumo profissional">
+                <img src="img/minha-foto.png" alt="Foto de perfil de Matheus Santos Carvalho" class="foto-perfil">
                 <div class="hero-card">
                     <p class="hero-card-title">Foco atual</p>
                     <p>Java, Golang, React, APIs, automação e projetos com impacto real no dia a dia.</p>
                 </div>
                 <div class="hero-card">
                     <p class="hero-card-title">Objetivo</p>
-                    <p>Apresentar experiência técnica com mais clareza para recrutadores e parceiros.</p>
+                    <p>Apresentar experiência técnica com clareza para recrutadores, parceiros e clientes.</p>
                 </div>
-            </div>
+            </aside>
         </section>
 
-        <section id="skills" class="content-section">
+        <section class="content-section">
             <div class="section-heading">
-                <p class="section-kicker">Stack organizada</p>
-                <h2>Linguagens e frameworks</h2>
+                <p class="section-kicker">Resumo do site</p>
+                <h2>Portfólio adaptado para a atividade MAPA</h2>
             </div>
 
             <div class="skill-groups">
                 <article class="info-card">
-                    <h3>Front-end</h3>
-                    <ul class="skills-list">
-                        <li><img src="src/icons/react.png" alt="React" class="skill-icon">React</li>
-                        <li><img src="src/icons/javascript.png" alt="JavaScript" class="skill-icon">JavaScript</li>
-                        <li><img src="src/icons/html5.png" alt="HTML & CSS" class="skill-icon">HTML e CSS</li>
-                    </ul>
+                    <h3>Sobre</h3>
+                    <p>Minha trajetória, formação, tecnologias estudadas e forma de evoluir como desenvolvedor.</p>
+                    <a href="sobre.html" class="project-link">Acessar página</a>
                 </article>
-
                 <article class="info-card">
-                    <h3>Back-end</h3>
-                    <ul class="skills-list">
-                        <li><img src="src/icons/go.png" alt="Golang" class="skill-icon">Golang</li>
-                        <li><img src="src/icons/java.png" alt="Java" class="skill-icon">Java</li>
-                        <li><img src="src/icons/php.png" alt="PHP" class="skill-icon">PHP</li>
-                        <li><img src="src/icons/python.png" alt="Python" class="skill-icon">Python</li>
-                        <li><img src="src/icons/mysql.png" alt="MySQL" class="skill-icon">MySQL</li>
-                    </ul>
+                    <h3>Projetos</h3>
+                    <p>Projetos fullstack organizados com contexto, tecnologias utilizadas e links de repositório.</p>
+                    <a href="projetos.html" class="project-link">Acessar página</a>
                 </article>
-
                 <article class="info-card">
-                    <h3>Ferramentas e apoio</h3>
-                    <ul class="skills-list">
-                        <li><img src="src/icons/git.png" alt="Git" class="skill-icon">Git e GitHub</li>
-                        <li><img src="src/icons/python.png" alt="Python" class="skill-icon">IA com Python</li>
-                        <li><img src="src/icons/icons8-inteligência-artificial.gif" alt="Inteligência Artificial" class="skill-icon">APIs e IA aplicada</li>
-                    </ul>
+                    <h3>Contato</h3>
+                    <p>Formulário validado por JavaScript e links diretos para WhatsApp, LinkedIn e GitHub.</p>
+                    <a href="contato.html" class="project-link">Acessar página</a>
                 </article>
             </div>
-        </section>
-
-        <section id="cursos" class="content-section">
-            <div class="section-heading">
-                <p class="section-kicker">Formação contínua</p>
-                <h2>Cursos</h2>
-            </div>
-
-            <div class="course-grid">
-                <article class="course-card">
-                    <h3>Udemy</h3>
-                    <ul>
-                        <li>Golang</li>
-                        <li>Java</li>
-                        <li>Git e GitHub</li>
-                        <li>React, JavaScript, HTML e CSS</li>
-                        <li>Machine Learning</li>
-                        <li>Deep Learning</li>
-                        <li>NLP</li>
-                        <li>IA Generativa</li>
-                        <li>Agentes de IA</li>
-                        <li>Python para IA</li>
-                    </ul>
-                </article>
-
-                <article class="course-card">
-                    <h3>Santander Open Academy</h3>
-                    <ul>
-                        <li>Python</li>
-                        <li>Power BI</li>
-                        <li>Excel</li>
-                    </ul>
-                </article>
-
-                <article class="course-card">
-                    <h3>Microsoft Learn</h3>
-                    <ul>
-                        <li>DevOps Azure</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-
-        <section id="mindset" class="content-section">
-            <div class="section-heading">
-                <p class="section-kicker">Como penso como dev</p>
-                <h2>Minha forma de construir e evoluir software</h2>
-            </div>
-
-            <div class="mindset-grid">
-                <article class="mindset-card">
-                    <h3>Código, teste e evolução constante</h3>
-                    <p>Minha forma de construir e evoluir software é colocando a mão na massa. Gosto de começar pelo essencial, fazer funcionar com clareza e depois refinar com mais estrutura, desempenho e organização.</p>
-                </article>
-                <article class="mindset-card">
-                    <h3>Aprendizado prático</h3>
-                    <p>Aprendo melhor criando projetos reais, enfrentando erros, ajustando detalhes e entendendo como cada decisão técnica impacta o resultado final.</p>
-                </article>
-                <article class="mindset-card">
-                    <h3>Tecnologia como ferramenta</h3>
-                    <p>Uso tecnologias como Java, Go, React e PHP para construir soluções úteis no dia a dia, sempre pensando em usabilidade, manutenção e valor real para quem vai usar.</p>
-                </article>
-                <article class="mindset-card">
-                    <h3>Melhoria contínua</h3>
-                    <p>Procuro evoluir um pouco a cada projeto, seja no código, no design, na lógica ou na forma de resolver problemas com mais maturidade.</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="projetos" class="content-section">
-            <div class="section-heading">
-                <p class="section-kicker">Portfólio organizado</p>
-                <h2>Projetos Fullstack</h2>
-            </div>
-
-            <div class="project-group">
-                <div class="group-header">
-                    <h3>Fullstack</h3>
-                    <p>Projetos que conectam interface, regras de negócio, autenticação e persistência de dados para entregar soluções completas.</p>
-                </div>
-
-                <div class="projetos-lista">
-                    <article class="projeto-card featured-project client-project">
-                        <video src="src/projetos/AC Engenharia e Energia Solar - Opera 2026-03-23 04-10-53 (1).mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <span class="project-badge">Projeto real entregue</span>
-                            <h4>AC Engenharia e Energia Solar</h4>
-                            <p class="project-context">Site desenvolvido para apresentar os serviços da empresa com mais credibilidade, reforçar a presença digital da marca e facilitar o contato direto com clientes.</p>
-
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Projeto para cliente</span>
-                                    <p>Estruturei uma página profissional focada em transmitir confiança, valor comercial e presença digital para um negócio real.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Objetivo</span>
-                                    <p>Destacar os serviços de engenharia e energia solar, fortalecer a imagem da empresa e gerar mais oportunidades de contato.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>O que desenvolvi</span>
-                                    <p>Organizei a apresentação da marca, separei as informações por seções estratégicas e criei uma navegação mais clara para o usuário.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Resultado</span>
-                                    <p>Entrega de um site institucional mais profissional, pronto para representar o cliente online e apoiar a captação de novos leads.</p>
-                                </div>
-                            </div>
-
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/react.png" alt="React" title="React" class="skill-icon">
-                                <img src="src/icons/javascript.png" alt="JavaScript" title="JavaScript" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://acengenhariasolar.com.br" target="_blank" rel="noreferrer" class="project-link">Visitar site do cliente</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card">
-                        <video src="src/projetos/portifolio.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>Portfólio Pessoal</h4>
-                            <p class="project-context">Sistema desenvolvido para apresentar minha experiência de forma profissional, reunir projetos em um só lugar e facilitar conexão com recrutadores e clientes.</p>
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Objetivo</span>
-                                    <p>Apresentar minha experiência, stack e projetos de forma clara para recrutadores e clientes.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>O que desenvolvi</span>
-                                    <p>Estrutura visual responsiva, organização de seções estratégicas e uma navegação mais intuitiva.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Tecnologias</span>
-                                    <p>React e JavaScript.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Resultado</span>
-                                    <p>Um portfólio mais profissional, direto e preparado para conversão.</p>
-                                </div>
-                            </div>
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/react.png" alt="React" title="React" class="skill-icon">
-                                <img src="src/icons/javascript.png" alt="JavaScript" title="JavaScript" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/portifolio3.0" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card">
-                        <video src="src/projetos/SGV Dashboard.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>Dashboard Financeiro</h4>
-                            <p class="project-context">Sistema desenvolvido para otimizar a leitura de indicadores financeiros e apoiar decisões com mais clareza em um contexto de operação comercial.</p>
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Objetivo</span>
-                                    <p>Facilitar a leitura de dados financeiros e o acompanhamento de desempenho.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>O que desenvolvi</span>
-                                    <p>Painel com visualização de informações, integração entre interface, lógica e dados.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Tecnologias</span>
-                                    <p>React, Java e MySQL.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Resultado</span>
-                                    <p>Uma base para monitoramento mais claro e apoio na tomada de decisão.</p>
-                                </div>
-                            </div>
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/react.png" alt="React" title="React" class="skill-icon">
-                                <img src="src/icons/java.png" alt="Java" title="Java" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/sgvpdv" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card">
-                        <video src="src/projetos/Pedidos Fast.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>API de Agendamentos</h4>
-                            <p class="project-context">Sistema criado para centralizar agendamentos e cadastro de usuários, reduzindo controle manual e melhorando a organização operacional.</p>
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Objetivo</span>
-                                    <p>Organizar horários e usuários em uma aplicação de agendamentos.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>O que desenvolvi</span>
-                                    <p>API REST com regras de negócio, comunicação com banco e integração com o front-end.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Tecnologias</span>
-                                    <p>Golang, React e MySQL.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Resultado</span>
-                                    <p>Fluxo mais estruturado para cadastro, consulta e gerenciamento de informações.</p>
-                                </div>
-                            </div>
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/go.png" alt="Golang" title="Golang" class="skill-icon">
-                                <img src="src/icons/react.png" alt="React" title="React" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/api-de-pedidos" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card featured-project ai-project">
-                        <video src="src/projetos/Login _ Help Desk com IA - Opera 2026-03-21 19-01-49.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>Help Desk com IA</h4>
-                            <p class="project-context">Projeto criado para agilizar o suporte, organizar chamados e usar inteligência artificial para tornar o atendimento mais rápido, claro e eficiente.</p>
-
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Problema</span>
-                                    <p>Equipes de suporte perdem tempo com triagem manual, respostas repetidas e dificuldade para priorizar chamados com rapidez.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Arquitetura</span>
-                                    <p>Estruturei uma base fullstack com interface web, fluxo de autenticação, organização de tickets e camada de IA para apoiar o atendimento.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Solução</span>
-                                    <p>O sistema centraliza os chamados, melhora a visualização do suporte e adiciona apoio inteligente para orientar respostas e acelerar a resolução.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Destaque IA</span>
-                                    <p>Esse foi meu primeiro projeto com IA aplicada, conectando automação, experiência do usuário e produtividade real em um único sistema.</p>
-                                </div>
-                            </div>
-
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/javascript.png" alt="JavaScript" title="JavaScript" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                                <img src="src/icons/python.png" alt="Python" title="Python" class="skill-icon">
-                                <img src="src/icons/icons8-inteligência-artificial.gif" alt="Inteligência Artificial" title="Inteligência Artificial" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/help-desk/tree/main" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card featured-project">
-                        <video src="src/projetos/Login Seguro JWT.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>Login Seguro JWT</h4>
-                            <p class="project-context">Sistema desenvolvido para reforçar a segurança de acesso em aplicações web, com autenticação mais confiável e melhor controle de sessão.</p>
-
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Problema</span>
-                                    <p>Sistemas web precisam controlar acesso de forma segura, evitando autenticações frágeis e fluxos confusos para o usuário.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Arquitetura</span>
-                                    <p>Estruturei o projeto com API REST em Golang, camada de autenticação com JWT, front-end em React e persistência de dados em MySQL.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Solução</span>
-                                    <p>Implementei um fluxo de login com validação de credenciais, emissão de token e controle de sessão para proteger rotas e melhorar a segurança da aplicação.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Decisões técnicas</span>
-                                    <p>Usei JWT pela praticidade no controle de sessão, Golang pela performance e simplicidade da API, e React para deixar a experiência de autenticação mais fluida.</p>
-                                </div>
-                            </div>
-
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/go.png" alt="Golang" title="Golang" class="skill-icon">
-                                <img src="src/icons/react.png" alt="React" title="React" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/SLAUTJWT" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card">
-                        <video src="src/projetos/todolist.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>Lista de Tarefas</h4>
-                            <p class="project-context">Aplicação criada para facilitar a organização de tarefas do dia a dia com um fluxo simples, útil e fácil de manter.</p>
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Objetivo</span>
-                                    <p>Facilitar a organização de tarefas do dia a dia em uma aplicação simples e funcional.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>O que desenvolvi</span>
-                                    <p>Operações CRUD, interface de uso e conexão com banco de dados para persistência das tarefas.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Tecnologias</span>
-                                    <p>Go e MySQL.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Resultado</span>
-                                    <p>Um sistema direto, útil e focado em produtividade.</p>
-                                </div>
-                            </div>
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/go.png" alt="Golang" title="Golang" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/go-todo-api" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="projeto-card featured-project">
-                        <video src="src/projetos/farmaexpress.mp4" class="projeto-img" autoplay loop muted playsinline></video>
-                        <div class="projeto-info">
-                            <h4>FarmaExpress</h4>
-                            <p class="project-context">Sistema desenvolvido para facilitar o acesso a medicamentos por pessoas com dificuldade de locomoção, conectando necessidade social a uma solução digital prática.</p>
-
-                            <div class="project-summary">
-                                <div class="project-summary-item">
-                                    <span>Problema</span>
-                                    <p>Muitas pessoas com dificuldade de locomoção encontram barreiras para pesquisar medicamentos e organizar pedidos com rapidez.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Arquitetura</span>
-                                    <p>Planejei uma estrutura fullstack com interface web, regras de negócio no back-end e armazenamento de dados para sustentar pedidos e informações do sistema.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Solução</span>
-                                    <p>Desenvolvi um fluxo que conecta navegação, consulta de itens, organização de pedidos e suporte funcional para tornar a experiência mais simples e acessível.</p>
-                                </div>
-                                <div class="project-summary-item">
-                                    <span>Decisões técnicas</span>
-                                    <p>Combinei HTML, CSS e JavaScript para a interface, com PHP, Python e MySQL para a parte funcional, buscando uma base prática, acessível e fácil de evoluir.</p>
-                                </div>
-                            </div>
-
-                            <div class="projeto-linguagens">
-                                <img src="src/icons/html5.png" alt="HTML & CSS" title="HTML e CSS" class="skill-icon">
-                                <img src="src/icons/javascript.png" alt="JavaScript" title="JavaScript" class="skill-icon">
-                                <img src="src/icons/python.png" alt="Python" title="Python" class="skill-icon">
-                                <img src="src/icons/php.png" alt="PHP" title="PHP" class="skill-icon">
-                                <img src="src/icons/mysql.png" alt="MySQL" title="MySQL" class="skill-icon">
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/yubr02/farmaexpress" target="_blank" rel="noreferrer" class="project-link">Ver repositório</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="contato" class="content-section contact-section">
-            <div class="section-heading">
-                <p class="section-kicker">Vamos conversar</p>
-                <h2>Pronto para criar algo real</h2>
-            </div>
-
-            <p class="contact-copy">Disponível para oportunidades como Desenvolvedor Full Stack. Se você precisa de alguém para construir APIs, sistemas web e soluções que resolvem problemas reais com clareza técnica e foco no negócio, vamos conversar.</p>
-
-
-            <div class="contact-actions">
-                <a href="https://wa.me/5511989977143" target="_blank" rel="noreferrer" class="cta-button cta-primary">Vamos trabalhar juntos</a>
-                <a href="#projetos" class="cta-button cta-secondary">Ver projetos</a>
-                <a href="src/certificados/curriculo/Matheus_Fullstack_Developer.pdf" download="Matheus_Fullstack_Developer.pdf" class="cta-button cta-secondary">Baixar curr&iacute;culo</a>
-                <a href="https://www.linkedin.com/in/matheus-santos-carvalho-88a610338" target="_blank" rel="noreferrer" class="cta-button cta-ghost">Dispon&iacute;vel para oportunidades</a>
-            </div>
-
-            <ul class="social-list">
-                <li>
-                    <a href="https://wa.me/5511989977143" target="_blank" rel="noreferrer">
-                        <img src="src/projetos/whatsapp.png" alt="WhatsApp" class="social-icon">
-                        <span>WhatsApp</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/in/matheus-santos-carvalho-88a610338" target="_blank" rel="noreferrer">
-                        <img src="src/redes sociais/link.png" alt="LinkedIn" class="social-icon">
-                        <span>LinkedIn</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://github.com/yubr02" target="_blank" rel="noreferrer">
-                        <img src="src/redes sociais/github.png" alt="GitHub" class="social-icon">
-                        <span>GitHub</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/pitocodev" target="_blank" rel="noreferrer">
-                        <img src="src/redes sociais/instagram.png" alt="Instagram" class="social-icon">
-                        <span>Instagram</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://x.com/Pitocodev" target="_blank" rel="noreferrer">
-                        <img src="src/redes sociais/x.png" alt="Twitter" class="social-icon">
-                        <span>Twitter</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.youtube.com/@moon6948" target="_blank" rel="noreferrer">
-                        <img src="src/redes sociais/youtube.png" alt="YouTube" class="social-icon">
-                        <span>YouTube</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="mailto:matheus.sa.ca@hotmail.com">
-                        <img src="src/redes sociais/out.png" alt="Email" class="social-icon">
-                        <span>Email</span>
-                    </a>
-                </li>
-            </ul>
         </section>
     </main>
+
+    <button type="button" class="back-to-top" aria-label="Voltar ao topo">↑</button>
 
     <footer>
         <p>&copy; 2026 Matheus Santos Carvalho. Todos os direitos reservados.</p>
     </footer>
-    <script>
-        (function () {
-            var root = document.documentElement;
-            var toggle = document.querySelector(".theme-toggle");
-            var menuToggle = document.querySelector(".menu-toggle");
-            var nav = document.querySelector(".site-nav");
 
-            function syncMobileNav() {
-                if (!menuToggle || !nav) {
-                    return;
-                }
-
-                if (window.innerWidth > 720) {
-                    menuToggle.setAttribute("aria-expanded", "false");
-                    nav.classList.remove("is-open");
-                }
-            }
-
-            if (!toggle) {
-                return;
-            }
-
-            var icon = toggle.querySelector(".theme-toggle-icon");
-            var text = toggle.querySelector(".theme-toggle-text");
-
-            function applyTheme(theme) {
-                var isLight = theme === "light";
-                root.setAttribute("data-theme", theme);
-                toggle.setAttribute("aria-pressed", String(isLight));
-                icon.textContent = isLight ? "\u263E" : "\u2600";
-                text.textContent = isLight ? "Modo escuro" : "Modo claro";
-            }
-
-            applyTheme(root.getAttribute("data-theme") || "dark");
-
-            toggle.addEventListener("click", function () {
-                var currentTheme = root.getAttribute("data-theme") || "dark";
-                var nextTheme = currentTheme === "light" ? "dark" : "light";
-
-                applyTheme(nextTheme);
-
-                try {
-                    localStorage.setItem("portfolio-theme", nextTheme);
-                } catch (error) {
-                    console.warn("Nao foi possivel salvar o tema.", error);
-                }
-            });
-
-            if (menuToggle && nav) {
-                menuToggle.addEventListener("click", function () {
-                    var isOpen = nav.classList.toggle("is-open");
-                    menuToggle.setAttribute("aria-expanded", String(isOpen));
-                });
-
-                nav.querySelectorAll("a").forEach(function (link) {
-                    link.addEventListener("click", function () {
-                        if (window.innerWidth <= 720) {
-                            nav.classList.remove("is-open");
-                            menuToggle.setAttribute("aria-expanded", "false");
-                        }
-                    });
-                });
-
-                window.addEventListener("resize", syncMobileNav);
-                syncMobileNav();
-            }
-        }());
-    </script>
+    <script src="js/script.js"></script>
 </body>
 </html>

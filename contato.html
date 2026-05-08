@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Matheus Santos Carvalho</title>
+    <meta name="description" content="Entre em contato com Matheus Santos Carvalho por formulário validado, WhatsApp, LinkedIn, GitHub ou e-mail.">
+    <meta name="keywords" content="contato, Matheus Santos Carvalho, formulário, WhatsApp, LinkedIn, GitHub, desenvolvedor">
+    <meta name="author" content="Matheus Santos Carvalho">
+    <link rel="icon" type="image/png" href="src/icons/logofavicon.png">
+    <script>
+        (function () {
+            try {
+                document.documentElement.setAttribute("data-theme", localStorage.getItem("portfolio-theme") || "dark");
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            }
+        }());
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-kicker">Portfólio</span>
+            <h1>Matheus Santos Carvalho</h1>
+        </div>
+        <div class="header-actions">
+            <button type="button" class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="contato.html" class="active">Contato</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Alternar modo claro e escuro" aria-pressed="false">
+                <span class="theme-toggle-icon" aria-hidden="true">&#9728;</span>
+                <span class="theme-toggle-text">Modo claro</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section contact-section">
+            <div class="section-heading">
+                <p class="section-kicker">Vamos conversar</p>
+                <h2>Contato profissional</h2>
+            </div>
+
+            <p class="contact-copy">Disponível para oportunidades como Desenvolvedor Full Stack. Envie uma mensagem pelo formulário ou acesse minhas redes profissionais.</p>
+
+            <div class="contact-layout">
+                <form class="contact-form" id="contact-form" novalidate>
+                    <!-- Os campos abaixo são validados em js/script.js conforme exigido na atividade. -->
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome">
+                    <small class="field-error" data-error-for="nome"></small>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="seuemail@exemplo.com">
+                    <small class="field-error" data-error-for="email"></small>
+
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem">
+                    <small class="field-error" data-error-for="assunto"></small>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem"></textarea>
+                    <small class="field-error" data-error-for="mensagem"></small>
+
+                    <button type="submit" class="cta-button cta-primary">Enviar mensagem</button>
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+
+                <aside class="contact-card" aria-label="Canais de contato">
+                    <h3>Canais diretos</h3>
+                    <ul class="social-list">
+                        <li><a href="https://wa.me/5511989977143" target="_blank" rel="noreferrer"><img src="src/projetos/whatsapp.png" alt="Ícone do WhatsApp" class="social-icon"><span>WhatsApp</span></a></li>
+                        <li><a href="https://www.linkedin.com/in/matheus-santos-carvalho-88a610338" target="_blank" rel="noreferrer"><img src="src/redes sociais/link.png" alt="Ícone do LinkedIn" class="social-icon"><span>LinkedIn</span></a></li>
+                        <li><a href="https://github.com/yubr02" target="_blank" rel="noreferrer"><img src="src/redes sociais/github.png" alt="Ícone do GitHub" class="social-icon"><span>GitHub</span></a></li>
+                        <li><a href="mailto:matheus.sa.ca@hotmail.com"><img src="src/redes sociais/out.png" alt="Ícone de e-mail" class="social-icon"><span>E-mail</span></a></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <button type="button" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+    <footer><p>&copy; 2026 Matheus Santos Carvalho. Todos os direitos reservados.</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
